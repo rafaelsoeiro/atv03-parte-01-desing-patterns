@@ -1,0 +1,7 @@
+Questão 2 — Vantagem da abordagem Observer
+
+O padrão Observer reduz o acoplamento entre a fonte de notícias e seus
+assinantes. A fonte conhece apenas a interface Assinante e pode avisar
+automaticamente todos os inscritos a cada publicação. Assim, é possível
+adicionar novos tipos de assinantes ou cancelar inscrições sem modificar a
+lógica de publicação.
