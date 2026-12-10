@@ -1,0 +1,7 @@
+Questão 5(c) — Princípio aberto/fechado
+
+Os adaptadores acrescentam a conversão para Celsius por meio de novas classes, sem modificar a classe MedidorFarenheit nem a interface MedidorCelsiusIF. Assim, o sistema é estendido para usar o termômetro adquirido preservando os códigos existentes. O adaptador de objeto usa composição e o de classe usa herança.
+
+Questão 5(d)
+
+O método clone() foi implementado em Experimento, no pacote questao1. Ele cria outra lista e pede a cada ação que crie uma cópia independente. Cada implementação de RoboAction é responsável por copiar também seus próprios atributos mutáveis.
